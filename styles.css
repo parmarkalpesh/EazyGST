@@ -111,6 +111,8 @@ dialog img { width: 100%; max-height: 72dvh; object-fit: contain; }
 .article ol, .article ul { padding-left: 1.2rem; }
 .article li + li { margin-top: .55rem; }
 .article .actions { margin-top: 2rem; }
+.legal-page .byline { margin-block: .75rem 1.1rem; }
+.legal-page p + p { margin-top: .85rem; }
 @media (max-width: 850px) {
   .hero { grid-template-columns: 1fr; gap: 2rem; }
   h1 { max-width: 16ch; }

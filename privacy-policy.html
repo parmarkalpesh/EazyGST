@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | EazyGST Billing</title>
+  <meta name="description" content="How EazyGST Billing handles business records, customer data, Gmail invoice sharing, and Google Drive backups.">
+  <link rel="icon" href="assets/brand-mark.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="index.html"><img src="assets/brand-mark.png" alt="" width="38" height="36"><span>EazyGST <strong>Billing</strong></span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav id="site-nav" class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="button button-small" href="https://gst-invoice-generator-drab.vercel.app/">Open Billing App</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap article legal-page" id="main">
+    <h1>Privacy Policy</h1>
+    <p class="byline">Last updated <time datetime="2026-12-05">5 December 2026</time></p>
+    <p>This policy explains how EazyGST Billing handles information when you visit this website or use the billing application.</p>
+
+    <h2>Information we handle</h2>
+    <ul>
+      <li><strong>Account information.</strong> Your username, password hash, account role, and activity records help us manage access, operate the service, and troubleshoot issues. The web app keeps your sign-in token in browser storage and clears it when you sign out.</li>
+      <li><strong>Business records.</strong> Company and tax details, customer and supplier contacts, products, purchases, stock records, invoices, and payment details such as bank account information or a UPI ID are used to operate your billing workspace and generate documents and reports.</li>
+      <li><strong>Enquiries and imports.</strong> The website contact form opens WhatsApp with the information you enter so you can review and send it. If you choose the optional Google Colab workflow for purchase OCR, the purchase PDF is processed using Google Colab. Review the extracted data before saving it to your workspace.</li>
+    </ul>
+
+    <h2>Google account connections</h2>
+    <p><strong>Gmail invoice sharing.</strong> When you connect Gmail in Company Profile, Google provides your verified email address and OAuth tokens. EazyGST stores the sender address and an encrypted refresh token for new Gmail connections. When you choose to email an invoice, EazyGST uses the Gmail API to send the message, recipient address, and invoice PDF from the connected account. The Gmail permission used by new connections allows email sending.</p>
+    <p><strong>Google Drive backups.</strong> When a super admin connects Google Drive, EazyGST stores a refresh token on the server and uses limited Drive access to check the connected account and find or create the backup folder. It uploads backup archives to that folder when a backup is requested or a configured schedule runs. Archives can include account records, company records, customer details, transactions, and audit logs. Gmail and Drive refresh tokens and SMTP passwords are excluded from those archives.</p>
+    <p>EazyGST uses information received from Google APIs for the connected features described here. Its use of that information follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>When information is shared</h2>
+    <p>Service providers process data for hosting, storage, and the features you request. When you share an invoice, the recipient receives the document through your chosen channel, such as Gmail, your configured SMTP provider, or WhatsApp. GST verification sends the GSTIN you submit to a lookup provider. Information may also be disclosed where required by law.</p>
+
+    <h2>Retention and your choices</h2>
+    <p>Account and billing records are retained to provide the service and address support, security, and applicable recordkeeping needs. You can ask for access to, correction of, or deletion of your information through our support channel. For records managed by your business, you can also contact your workspace administrator.</p>
+    <p>To stop future access, disconnect Gmail in <strong>Company Profile → Email Sharing</strong> or disconnect Drive in <strong>Super Admin</strong>. Disconnecting removes the corresponding saved refresh token from EazyGST. You can also manage access in <a href="https://myaccount.google.com/connections">your Google Account</a>. Previously sent emails and uploaded backups stay in their destination accounts and can be managed there.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions or data requests, contact <a href="index.html#contact">Madhav Infotech through the EazyGST support page</a>. Include the workspace and the type of request so we can identify the relevant records.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <a class="brand" href="index.html"><img src="assets/brand-mark.png" alt="" width="35" height="33"><span>EazyGST <strong>Billing</strong></span></a>
+      <nav aria-label="Footer navigation">
+        <a href="index.html#contact">Contact</a>
+        <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+      </nav>
+    </div>
+    <div class="wrap developer-credit">Developed by <a href="https://www.madhavinfotech.in/">Madhav Infotech</a></div>
+  </footer>
+</body>
+</html>
