@@ -3,29 +3,153 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GST Billing Software for Small Businesses in India | EazyGST</title>
-  <meta name="description" content="Create GST invoices, download and share PDFs, save customer and product details, and export GST reports with EazyGST Billing for Indian small businesses.">
+  <title>EazyGST Billing — GST Billing &amp; Invoicing Software in India | Madhav Infotech</title>
+  <meta name="description" content="EazyGST Billing by Madhav Infotech is GST billing software for Indian small businesses. Generate CGST/SGST/IGST tax invoices, manage inventory, customer &amp; supplier khata, share PDFs on WhatsApp or Email, and export GST reports.">
+  <meta name="keywords" content="GST billing software India, GST invoice generator, EazyGST Billing, Madhav Infotech, CGST SGST IGST software, customer khata, supplier khata, inventory billing software, GSTR-1 report export, WhatsApp GST invoice">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_IN">
   <meta property="og:site_name" content="EazyGST Billing">
-  <meta property="og:title" content="EazyGST Billing | GST Billing Software for Indian Businesses">
-  <meta property="og:description" content="See how EazyGST helps shops, traders, and service businesses create GST invoices and organise records for their accountant.">
+  <meta property="og:title" content="EazyGST Billing — GST Billing Software for Indian Businesses | Madhav Infotech">
+  <meta property="og:description" content="Create compliant GST invoices, track inventory, manage Customer &amp; Supplier Khata, share PDFs on WhatsApp or Email, and export GST reports. Developed by Madhav Infotech.">
   <link rel="icon" href="assets/brand-mark.png">
   <link rel="stylesheet" href="styles.css">
   <script defer src="site.js"></script>
   <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"EazyGST Billing","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","description":"GST invoicing, customer and product management, and GST reports for Indian small businesses.","featureList":["GST invoice generator","Invoice PDF download","Customer and product catalogs","GST report CSV export"]}
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "__SITE_URL__#organization",
+          "name": "Madhav Infotech",
+          "url": "https://www.madhavinfotech.in/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "assets/brand-mark.png"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "India"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+91-7016223029",
+            "contactType": "sales",
+            "areaServed": "IN",
+            "availableLanguage": ["en", "hi", "gu"]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "__SITE_URL__#website",
+          "name": "EazyGST Billing",
+          "url": "__SITE_URL__",
+          "inLanguage": "en-IN",
+          "publisher": { "@id": "__SITE_URL__#organization" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "__SITE_URL__#software",
+          "name": "EazyGST Billing",
+          "alternateName": "EazyGST Invoice Generator",
+          "applicationCategory": "BusinessApplication",
+          "applicationSubCategory": "GST Billing and Accounting Software",
+          "operatingSystem": "Web browser",
+          "url": "__SITE_URL__",
+          "installUrl": "https://gst-invoice-generator-drab.vercel.app/",
+          "inLanguage": "en-IN",
+          "countriesSupported": "IN",
+          "image": "assets/billing-dashboard.jpg",
+          "screenshot": "assets/billing-dashboard.jpg",
+          "creator": { "@id": "__SITE_URL__#organization" },
+          "publisher": { "@id": "__SITE_URL__#organization" },
+          "description": "Web-based GST billing, inventory tracking, customer and supplier khata, purchase bill management, and GST reporting software built by Madhav Infotech for Indian small businesses.",
+          "featureList": [
+            "Automatic CGST, SGST, UTGST and IGST tax invoice generator",
+            "HSN and SAC code support with GSTIN verification",
+            "A4 and A5 invoice PDF download and printing",
+            "One-click invoice sharing via Gmail, SMTP email, and WhatsApp",
+            "Customer and Supplier Khata (ledger statements and payment tracking)",
+            "Product catalog, inventory stock tracking, and stock movement history",
+            "Purchase bills, supplier payments, and GSTR-2B comparison",
+            "Itemised GST reports and CSV export for GSTR-1 reconciliation",
+            "Google Drive automated and manual backups"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "INR",
+            "availability": "https://schema.org/OnlineOnly",
+            "url": "https://gst-invoice-generator-drab.vercel.app/"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "__SITE_URL__#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Who developed EazyGST Billing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "EazyGST Billing is developed and maintained by Madhav Infotech (https://www.madhavinfotech.in/) for Indian small businesses, retail shops, traders, service centers, and freelancers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who is EazyGST Billing for?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is designed for Indian small businesses that regularly create GST invoices, including retail shops, wholesalers, traders, freelancers, and service teams."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does EazyGST calculate CGST, SGST, and IGST automatically?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "EazyGST compares your company state in Company Settings with the selected place of supply and customer GSTIN. Intra-state sales split tax into CGST and SGST (or UTGST), while inter-state sales apply IGST automatically."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does EazyGST include Inventory, Purchase Bills, and Customer or Supplier Khata?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. EazyGST includes product stock tracking with automatic inward and outward movements, supplier purchase bill tracking, and Customer and Supplier Khata statements with payment tracking and PDF downloads."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I send a GST invoice on WhatsApp and Email?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You can email invoice PDFs directly through connected Gmail or custom SMTP, or share invoices on WhatsApp via WhatsApp chat or connected WhatsApp Business PDF delivery."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I export GST reports to Excel and back up data to Google Drive?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Export itemised GST reports, sales summaries, and payment ledgers as CSV for Excel or your accountant, and connect Google Drive in Super Admin for manual or scheduled ZIP backups."
+              }
+            }
+          ]
+        }
+      ]
+    }
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap nav-row">
-      <a class="brand" href="index.html"><img src="assets/brand-mark.png" alt="" width="38" height="36"> <span>EazyGST <strong>Billing</strong></span></a>
+      <a class="brand" href="index.html"><img src="assets/brand-mark.png" alt="EazyGST Billing logo" width="38" height="36"> <span>EazyGST <strong>Billing</strong></span></a>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
       <nav id="site-nav" class="nav-links" aria-label="Main navigation">
-        <a href="#features">Features</a><a href="#business">For Businesses</a><a href="#guides">Guides</a><a href="news.html">News</a><a href="blog.html">Blog</a>
+        <a href="#features">Features</a><a href="#capabilities">Modules</a><a href="#guides">Guides</a><a href="news.html">News</a><a href="blog.html">Blog</a>
         <a href="#contact">Contact</a><a class="button button-small" href="https://gst-invoice-generator-drab.vercel.app/">Open Billing App</a>
       </nav>
     </div>
@@ -33,42 +157,78 @@
   <main id="main">
     <section class="hero wrap">
       <div class="hero-copy">
-        <p class="kicker"><span></span> Built for Indian small businesses</p>
+        <p class="kicker"><span></span> Developed by Madhav Infotech · Built for India</p>
         <h1>GST billing made <em>simpler.</em></h1>
-        <p class="intro">Create GST invoices, send professional PDFs, and see how your business is doing. Give billing, customer records and GST reports one home.</p>
+        <p class="intro">Create compliant GST invoices, track inventory and Customer &amp; Supplier Khata, share PDFs on WhatsApp or Email, and export month-end GST reports in one place.</p>
         <div class="actions">
           <a class="button" href="https://gst-invoice-generator-drab.vercel.app/">Open Billing App</a>
           <a class="button button-outline" href="#features">Explore Features</a>
         </div>
-        <ul class="hero-benefits" aria-label="Highlights"><li>GST calculation</li><li>Invoice PDFs</li><li>GST reports</li></ul>
+        <ul class="hero-benefits" aria-label="Highlights"><li>Auto CGST / SGST / IGST</li><li>Inventory &amp; Khata</li><li>WhatsApp &amp; Email PDFs</li></ul>
       </div>
       <figure class="hero-visual">
         <div class="app-frame"><div class="frame-top"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Business dashboard</span><span></span></div>
           <button class="screen-button" type="button" data-preview aria-label="Enlarge the business dashboard screenshot">
-            <img src="assets/billing-dashboard.jpg" alt="EazyGST dashboard with sales totals, GST collected, and a monthly sales trend chart" width="1320" height="724" fetchpriority="high">
+            <img src="assets/billing-dashboard.jpg" alt="EazyGST Billing dashboard showing sales totals, GST collected, and a monthly sales trend chart" width="1320" height="724" fetchpriority="high">
           </button>
         </div>
-        <figcaption>EazyGST Billing dashboard · Product screenshot</figcaption>
+        <figcaption>EazyGST Billing dashboard · Software by Madhav Infotech</figcaption>
       </figure>
     </section>
 
-    <div class="audience"><div class="wrap audience-row"><span>For teams that bill every day</span><ul><li>Retail shops</li><li>Traders</li><li>Service businesses</li><li>Freelancers</li></ul></div></div>
+    <div class="audience"><div class="wrap audience-row"><span>Built for Indian businesses</span><ul><li>Retail shops</li><li>Wholesalers &amp; Traders</li><li>Service centers</li><li>Freelancers &amp; SMEs</li></ul></div></div>
 
     <section class="section wrap" id="features" aria-labelledby="feature-title">
-      <div class="section-heading"><p class="kicker">Product features</p><h2 id="feature-title">From the first item to the final invoice.</h2><p>Save the details you reuse, check the tax split, and find the invoice again when a customer calls.</p></div>
+      <div class="section-heading"><p class="kicker">Product features</p><h2 id="feature-title">From the first item to the final invoice.</h2><p>Save the details you reuse, check the GST tax split automatically, and find any invoice again in seconds.</p></div>
       <div class="showcase-grid">
         <article class="showcase-main">
-          <div class="showcase-copy"><h3>GST invoice generator</h3><p>Choose a saved customer and catalog items, add HSN or SAC codes, then confirm the place of supply. Preview the CGST, SGST, UTGST or IGST breakdown before creating the invoice.</p><a class="text-link" href="gst-invoice-guide.html">Read the GST invoice guide</a></div>
-          <button class="screen-button" type="button" data-preview aria-label="Enlarge the GST invoice builder screenshot"><img src="assets/gst-invoice-builder.jpg" alt="EazyGST invoice builder showing item fields and a GST invoice total" width="1120" height="547" loading="lazy"></button>
+          <div class="showcase-copy"><h3>GST invoice generator</h3><p>Choose a saved customer and catalog items, add HSN or SAC codes, and confirm the place of supply. Preview the CGST, SGST, UTGST or IGST breakdown before creating the invoice.</p><a class="text-link" href="gst-invoice-guide.html">Read the GST invoice guide</a></div>
+          <button class="screen-button" type="button" data-preview aria-label="Enlarge the GST invoice builder screenshot"><img src="assets/gst-invoice-builder.jpg" alt="EazyGST invoice builder showing item fields, HSN/SAC, and GST invoice total" width="1120" height="547" loading="lazy"></button>
         </article>
         <div class="showcase-side">
-          <article class="showcase-card"><div class="showcase-copy"><h3>Customers and product catalog</h3><p>Reuse customer details, item prices, and GST rates for repeat billing.</p></div><button class="screen-button" type="button" data-preview aria-label="Enlarge the catalog screenshot"><img src="assets/product-catalog.jpg" alt="EazyGST product catalog with selling prices, HSN and GST rate columns" width="1160" height="478" loading="lazy"></button></article>
-          <article class="showcase-card"><div class="showcase-copy"><h3>GST reports and CSV export</h3><p>Review billed transactions and share item-level tax data with your accountant.</p><a class="text-link" href="gst-reporting-guide.html">Read the GST reporting guide</a></div><button class="screen-button" type="button" data-preview aria-label="Enlarge the GST reports screenshot"><img src="assets/gst-reports.jpg" alt="EazyGST GST report with CGST, SGST, IGST and total tax cards" width="1120" height="318" loading="lazy"></button></article>
+          <article class="showcase-card"><div class="showcase-copy"><h3>Customers, suppliers and catalog</h3><p>Reuse customer GSTINs, supplier records, item prices, and tax brackets for fast repeat billing.</p></div><button class="screen-button" type="button" data-preview aria-label="Enlarge the catalog screenshot"><img src="assets/product-catalog.jpg" alt="EazyGST product catalog with selling prices, HSN and GST rate columns" width="1160" height="478" loading="lazy"></button></article>
+          <article class="showcase-card"><div class="showcase-copy"><h3>GST reports and CSV export</h3><p>Review billed transactions, compare purchase GST, and share item-level tax data with your accountant.</p><a class="text-link" href="gst-reporting-guide.html">Read the GST reporting guide</a></div><button class="screen-button" type="button" data-preview aria-label="Enlarge the GST reports screenshot"><img src="assets/gst-reports.jpg" alt="EazyGST GST report with CGST, SGST, IGST and total tax cards" width="1120" height="318" loading="lazy"></button></article>
         </div>
       </div>
     </section>
 
-    <section class="section soft" id="business" aria-labelledby="business-title"><div class="wrap business-layout">
+    <section class="section soft" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="kicker">Complete billing workspace</p>
+          <h2 id="capabilities-title">Everything Indian SMBs need in one GST software.</h2>
+          <p>Developed by <a href="https://www.madhavinfotech.in/">Madhav Infotech</a> to replace scattered spreadsheets, paper registers, and manual tax calculations.</p>
+        </div>
+        <div class="capability-grid">
+          <article class="capability-card">
+            <h3>Automatic GST Calculation</h3>
+            <p>Detects intra-state (CGST + SGST/UTGST) and inter-state (IGST) supply automatically with HSN/SAC codes and GSTIN verification.</p>
+          </article>
+          <article class="capability-card">
+            <h3>Customer &amp; Supplier Khata</h3>
+            <p>Track partial payments, customer advances, supplier bills, opening/closing balances, and export PDF ledger statements.</p>
+          </article>
+          <article class="capability-card">
+            <h3>Live Inventory &amp; Purchases</h3>
+            <p>Deduct stock on invoice creation, restore items automatically when a bill is cancelled, and record supplier purchase bills.</p>
+          </article>
+          <article class="capability-card">
+            <h3>WhatsApp &amp; Email Sharing</h3>
+            <p>Send GST invoice PDFs directly via Gmail OAuth, custom company SMTP, or WhatsApp with customizable default templates.</p>
+          </article>
+          <article class="capability-card">
+            <h3>CA-Ready GST Reports</h3>
+            <p>Export itemised GSTR-1 sales, payment status, stock movements, and GSTR-2B comparison summaries in CSV or Excel-ready format.</p>
+          </article>
+          <article class="capability-card">
+            <h3>Multi-User &amp; Drive Backup</h3>
+            <p>Super Admin controls per-account feature access, invoice limits, rolling audit logs, and automated Google Drive ZIP backups.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="business" aria-labelledby="business-title"><div class="wrap business-layout">
       <div class="section-heading"><p class="kicker">For your business</p><h2 id="business-title">Keep billing organised as orders grow.</h2><p>Give staff a repeatable way to bill and give your accountant records they can review without chasing individual invoices.</p></div>
       <div class="problem-list">
         <article><span class="step-mark" aria-hidden="true">↺</span><div><h3>Re-entering repeat orders?</h3><p>Reuse customer and product records or duplicate a past invoice as a draft. Review the details and update what changed.</p></div></article>
@@ -79,7 +239,7 @@
 
     <section class="section wrap" aria-labelledby="journal-title">
       <div class="section-heading"><p class="kicker">From the billing desk</p><h2 id="journal-title">News and practical reads.</h2></div>
-      <div class="journal-grid"><a class="journal-card" href="blog.html"><img src="assets/product-catalog.jpg" loading="lazy" alt=""><div><span class="kicker">Billing blog</span><h3>At the counter</h3><p>Practical ways to organise a catalog and prepare your next repeat invoice.</p></div></a><a class="journal-card" href="news.html"><img src="assets/gst-invoice-builder.jpg" loading="lazy" alt=""><div><span class="kicker">Product news</span><h3>Inside EazyGST</h3><p>Explore the invoice preview and find the latest additions to the billing library.</p></div></a></div>
+      <div class="journal-grid"><a class="journal-card" href="blog.html"><img src="assets/product-catalog.jpg" loading="lazy" alt="EazyGST product catalog interface"><div><span class="kicker">Billing blog</span><h3>At the counter</h3><p>Practical ways to organise a catalog and prepare your next repeat invoice.</p></div></a><a class="journal-card" href="news.html"><img src="assets/gst-invoice-builder.jpg" loading="lazy" alt="EazyGST GST invoice builder preview"><div><span class="kicker">Product news</span><h3>Inside EazyGST</h3><p>Explore the invoice preview and find the latest additions to the billing library.</p></div></a></div>
     </section>
     <section class="section wrap" id="guides" aria-labelledby="guides-title">
       <div class="section-heading"><p class="kicker">Billing guides</p><h2 id="guides-title">Practical help for your next billing day.</h2></div>
@@ -92,17 +252,19 @@
     <section class="section faq soft" id="faq"><div class="wrap faq-layout">
       <div class="section-heading"><p class="kicker">Frequently asked questions</p><h2>Before you start.</h2></div>
       <div class="faq-list">
-        <details><summary>Who is EazyGST Billing for?</summary><p>It is designed for Indian small businesses that regularly create invoices, including shops, traders, freelancers, and service teams.</p></details>
-        <details><summary>Can I send a GST invoice on WhatsApp?</summary><p>Yes. Download the invoice PDF and open the customer's WhatsApp chat from Invoice History to attach it. Direct PDF sending is available when WhatsApp Business is configured for your deployment.</p></details>
-        <details><summary>Can I export GST reports to Excel?</summary><p>Export the itemised GST report as a CSV. Open it in Excel or send it to your accountant for review.</p></details>
-        <details><summary>Can I back up billing data to Google Drive?</summary><p>A super admin can connect Google Drive for manual backups. Automated backups run when scheduled backup is configured on the backend.</p></details>
+        <details><summary>Who developed EazyGST Billing?</summary><p>EazyGST Billing is developed and supported by <a href="https://www.madhavinfotech.in/">Madhav Infotech</a> for Indian small businesses, traders, shops, and service teams.</p></details>
+        <details><summary>Who is EazyGST Billing for?</summary><p>It is designed for Indian small businesses that regularly create invoices, including retail shops, wholesalers, traders, freelancers, and service teams.</p></details>
+        <details><summary>How does EazyGST calculate CGST, SGST, and IGST automatically?</summary><p>It compares your business state with the customer's place of supply. Intra-state sales split GST into CGST and SGST (or UTGST), while inter-state sales apply IGST automatically.</p></details>
+        <details><summary>Does it include Inventory, Purchase Bills, and Customer or Supplier Khata?</summary><p>Yes. EazyGST tracks product stock movements, supplier purchase bills, and Customer &amp; Supplier Khata statements with partial payments and downloadable PDF statements.</p></details>
+        <details><summary>Can I send a GST invoice on WhatsApp and Email?</summary><p>Yes. Download the invoice PDF, send it via WhatsApp chat or WhatsApp Business, or email it directly using connected Gmail or custom SMTP settings.</p></details>
+        <details><summary>Can I export GST reports to Excel and back up data to Google Drive?</summary><p>Yes. Export itemised GST reports as CSV for Excel or your accountant, and connect Google Drive in Super Admin for manual and scheduled ZIP backups.</p></details>
       </div>
     </div></section>
 
-    <section class="wrap final-section"><div class="final-card"><div><h2>Ready to create your next invoice?</h2><p>Open your billing workspace and get started.</p></div><a class="button" href="https://gst-invoice-generator-drab.vercel.app/">Open Billing App</a></div></section>
-  <section id="contact" class="wrap section contact-layout" aria-labelledby="contact-title">
+    <section class="wrap final-section"><div class="final-card"><div><h2>Ready to create your next invoice?</h2><p>Open your EazyGST Billing workspace by Madhav Infotech and get started.</p></div><a class="button" href="https://gst-invoice-generator-drab.vercel.app/">Open Billing App</a></div></section>
+    <section id="contact" class="wrap section contact-layout" aria-labelledby="contact-title">
       <div><p class="kicker">Contact Madhav Infotech</p><h2 id="contact-title">Ask about EazyGST Billing.</h2>
-        <p>Tell us what you need for your business. You can review and send your enquiry in WhatsApp.</p>
+        <p>Tell us what you need for your business. Reach Madhav Infotech directly on WhatsApp for demos, setup, or custom requirements.</p>
         <a href="https://wa.me/917016223029">WhatsApp +91 70162 23029</a>
       </div>
       <form id="contact-form" class="contact-fields" action="https://wa.me/917016223029" hidden>
@@ -113,7 +275,7 @@
       </form>
     </section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-row"><a class="brand" href="index.html"><img src="assets/brand-mark.png" alt="" width="35" height="33"><span>EazyGST <strong>Billing</strong></span></a><nav aria-label="Footer navigation"><a href="#features">Features</a><a href="#guides">Guides</a><a href="news.html">News</a><a href="blog.html">Blog</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></nav></div><div class="wrap developer-credit">Developed by <a href="https://www.madhavinfotech.in/">Madhav Infotech</a></div></footer>
+  <footer class="site-footer"><div class="wrap footer-row"><a class="brand" href="index.html"><img src="assets/brand-mark.png" alt="EazyGST Billing logo" width="35" height="33"><span>EazyGST <strong>Billing</strong></span></a><nav aria-label="Footer navigation"><a href="#features">Features</a><a href="#capabilities">Modules</a><a href="#guides">Guides</a><a href="news.html">News</a><a href="blog.html">Blog</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></nav></div><div class="wrap developer-credit">Developed by <a href="https://www.madhavinfotech.in/">Madhav Infotech</a> · Official website: <a href="https://eazygst-invoice-genrate.vercel.app/">eazygst-invoice-genrate.vercel.app</a></div></footer>
   <dialog id="screenshot-viewer" aria-labelledby="screenshot-title"><div class="viewer-top"><h2 id="screenshot-title">Product screenshot</h2><form method="dialog"><button class="button button-outline button-small">Close</button></form></div><img alt=""></dialog>
 </body>
 </html>

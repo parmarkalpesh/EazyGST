@@ -1,0 +1,27 @@
+# EazyGST Billing — GST Billing & Invoicing Software for India
+
+> EazyGST Billing is a web-based GST billing, inventory, customer/supplier khata, and GST reporting software developed by **Madhav Infotech** for Indian small businesses, retail shops, traders, service providers, and freelancers.
+
+- Official Website: https://eazygst-invoice-genrate.vercel.app/
+- Web Billing Application: https://gst-invoice-generator-drab.vercel.app/
+- Developer / Publisher: Madhav Infotech (https://www.madhavinfotech.in/)
+- Contact / Sales & Support (WhatsApp): +91 70162 23029 (https://wa.me/917016223029)
+- Primary Region & Language: India (en-IN)
+
+## Key Capabilities
+- **GST Tax Invoice Generator:** Automatic CGST + SGST / UTGST (intra-state) and IGST (inter-state) routing based on place of supply, with HSN/SAC codes, discounts, custom invoice appearance (Original, Classic, Modern, Minimal), and auto-numbering.
+- **Invoice History & Sharing:** Download/print A4 or A5 GST invoice PDFs, duplicate past invoices as drafts, cancel bills with automatic inventory stock restoration, and share invoices via Gmail OAuth, custom SMTP email, or WhatsApp.
+- **Customer Management & Khata (Ledger):** Save customer GSTIN, contact, and billing state; track partial payments, customer advances, statement PDFs, and overdue payment reminders.
+- **Supplier List, Purchase Bills & Khata:** Manage suppliers, upload purchase bills (with OCR support), record supplier bill payments, view supplier khata statements, and compare GSTR-2B statements.
+- **Product Catalog & Inventory Tracking:** Track stock quantities, low-stock alerts, manual stock adjustments, and complete inward/outward stock movement history.
+- **Investments & Service Tracker:** Record business expenses, equipment purchases, and service jobs with spare parts and net profit tracking.
+- **GST Reports & Exports:** View and export sales summaries, itemised GST (CGST/SGST/IGST) CSV reports, payment status reports, and trading summaries for accountants.
+- **SaaS Super Admin & Cloud Backup:** Role-based module/report access controls, invoice limits, audit logs, default Email/WhatsApp templates, and manual/scheduled Google Drive ZIP backups.
+
+## Guides & Resources
+- [Home](https://eazygst-invoice-genrate.vercel.app/): Product overview, features, screenshots, FAQs, and contact details.
+- [How to Create a GST Invoice](https://eazygst-invoice-genrate.vercel.app/gst-invoice-guide.html): Step-by-step guide for GSTIN, HSN/SAC, place of supply, and PDF sharing.
+- [GST Reporting & CSV Export Guide](https://eazygst-invoice-genrate.vercel.app/gst-reporting-guide.html): Month-end GST reconciliation and accountant CSV export workflow.
+- [Small Business Billing Blog](https://eazygst-invoice-genrate.vercel.app/blog.html): Practical workflows for repeat customer invoicing and catalog management.
+- [Product News](https://eazygst-invoice-genrate.vercel.app/news.html): Latest updates and product notes from EazyGST Billing.
+- [Privacy Policy](https://eazygst-invoice-genrate.vercel.app/privacy-policy.html) & [Terms of Service](https://eazygst-invoice-genrate.vercel.app/terms-of-service.html).
